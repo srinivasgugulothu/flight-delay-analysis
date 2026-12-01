@@ -1,0 +1,4 @@
+origin,flights,avg_dep_delay_min,cancellation_rate_pct
+EWR,120835,15.11,2.68
+JFK,111279,12.11,1.67
+LGA,104662,10.35,3.01

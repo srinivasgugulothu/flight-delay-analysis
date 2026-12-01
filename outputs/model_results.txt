@@ -1,0 +1,25 @@
+Target: departure delay > 15 min
+Train/test: 75/25 stratified
+Positive rate: 0.215
+ROC-AUC: 0.750
+
+              precision    recall  f1-score   support
+
+           0      0.888     0.679     0.770     64437
+           1      0.370     0.687     0.481     17694
+
+    accuracy                          0.681     82131
+   macro avg      0.629     0.683     0.626     82131
+weighted avg      0.776     0.681     0.708     82131
+
+Top features:
+hour          0.435503
+month         0.092501
+temp          0.081868
+precip        0.056302
+visib         0.050682
+seats         0.047792
+carrier_EV    0.038008
+wind_speed    0.034479
+distance      0.026701
+carrier_US    0.017158

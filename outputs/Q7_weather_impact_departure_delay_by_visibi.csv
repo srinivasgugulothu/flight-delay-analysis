@@ -1,0 +1,7 @@
+visibility_band,precip_band,flights,avg_dep_delay_min
+Low (<2 mi),Rain/Snow,2623,36.49
+Good (>=5 mi),Rain/Snow,12572,32.68
+Low (<2 mi),Dry,4195,26.33
+Medium (2-5 mi),Rain/Snow,5891,24.71
+Medium (2-5 mi),Dry,4812,17.05
+Good (>=5 mi),Dry,296900,11.07

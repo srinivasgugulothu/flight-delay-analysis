@@ -1,0 +1,7 @@
+nycflights13
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+setuptools<81

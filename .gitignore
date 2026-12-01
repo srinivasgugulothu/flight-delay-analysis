@@ -1,0 +1,3 @@
+powerbi_data/flights_fact.csv
+__pycache__/
+run_log.txt
